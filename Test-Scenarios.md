@@ -25,6 +25,9 @@ Test Scenarios:
 - What happens if there are custom and contrib folders and Drupdates is told NOT to ignore custom folder
 - What happens fir working dir isn't writable
 - What happens if api_call fails because of receiving resource (ie site times out)
+- What happens if the working dir has '~', or $HOME in the beginning
+- What happens if there are multiple working directories
+- What happens if the multiple working directories have different ways they build sites
 
 Settings tests:
 - test that default are being red
