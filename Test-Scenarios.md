@@ -28,7 +28,7 @@ Test Scenarios:
 - What happens if the working dir has '~', or $HOME in the beginning
 - What happens if there are multiple working directories
 - What happens if the multiple working directories have different ways they build sites
-
+- What happens when the mysql super user password = ""
 Settings tests:
 - test that default are being red
 - test thet ~/.drupdates/settings.yaml is being read
