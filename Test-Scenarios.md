@@ -31,10 +31,11 @@ Test Scenarios:
 - What happens when the mysql super user password = ""
 Settings tests:
 - test that default are being red
-- test thet ~/.drupdates/settings.yaml is being read
+- test that ~/.drupdates/settings.yaml is being read
 - test that the plugin settings are read
 - test that the options passed on CLI are read
 - test that the prompts settings are read
 - Test that the settings are not reading settings from other settings
 - What happens if any of the following settings are set via the CLI
   workingDir, datastoreDriver, datastorePort, datastoreHost, webrootDir
+- ensure that both yaml and INI formats are supported for make files
