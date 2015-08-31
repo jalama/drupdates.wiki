@@ -1,0 +1,14 @@
+- test docs build on release branch
+- Pull Request to master
+- Verify Travis CI tests pass
+- tag git commit
+- push tag
+- git clone git@github.com:jalama/drupdates.git
+- cd drupdates
+- pyenv global 3.4.3
+- pip install .
+- python setup.py sdist
+- python setup.py bdist_wheel --universal
+- upload tar file to https://pypi.python.org/pypi in drupdates/dist
+- upload wheel file https://pypi.python.org/pypi in drupdates/dist
+- edit the pypi page, change the version number
