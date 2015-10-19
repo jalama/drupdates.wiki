@@ -1,3 +1,4 @@
+- Update setup.py to new version number
 - test docs build on release branch
 - Pull Request to master
 - Verify Travis CI tests pass
